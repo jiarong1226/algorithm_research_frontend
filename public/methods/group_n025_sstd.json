@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "id": "sstd_bit",
+  "id": "group_n025_sstd",
   "title": "SS-TD 音频水印与 RMS 增益补偿",
   "category": "内容水印",
   "summary": "向 WAV 嵌入灰度图像，比较改变振幅后直接提取与 RMS 校正的水印。",
@@ -62,12 +62,12 @@
       "description": "手动选择同目录 input.wav 与 watermark.png，α = 0.25，增益 0.8。对比直接提取的噪点和校正后恢复的棋盘格。",
       "input": {
         "kind": "audio",
-        "src": "samples/sstd_bit/input.wav",
+        "src": "samples/group_n025_sstd/input.wav",
         "label": "input.wav"
       },
       "output": {
         "kind": "audio",
-        "src": "samples/sstd_bit/marked.wav",
+        "src": "samples/group_n025_sstd/marked.wav",
         "label": "marked.wav"
       },
       "parameters": {
@@ -80,12 +80,12 @@
       "description": "手动选择同目录 input.wav 与 watermark.png，α = 0.25，增益 0.8。对比直接提取的噪点和校正后恢复的棋盘格。",
       "input": {
         "kind": "image",
-        "src": "samples/sstd_bit/watermark.png",
+        "src": "samples/group_n025_sstd/watermark.png",
         "label": "watermark.png"
       },
       "output": {
         "kind": "image",
-        "src": "samples/sstd_bit/direct.png",
+        "src": "samples/group_n025_sstd/direct.png",
         "label": "direct.png"
       },
       "parameters": {
@@ -98,12 +98,12 @@
       "description": "手动选择同目录 input.wav 与 watermark.png，α = 0.25，增益 0.8。对比直接提取的噪点和校正后恢复的棋盘格。",
       "input": {
         "kind": "image",
-        "src": "samples/sstd_bit/watermark.png",
+        "src": "samples/group_n025_sstd/watermark.png",
         "label": "watermark.png"
       },
       "output": {
         "kind": "image",
-        "src": "samples/sstd_bit/corrected.png",
+        "src": "samples/group_n025_sstd/corrected.png",
         "label": "corrected.png"
       },
       "parameters": {

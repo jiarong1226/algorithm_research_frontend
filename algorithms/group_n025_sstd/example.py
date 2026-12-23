@@ -5,7 +5,7 @@ import numpy as np
 import soundfile as sf
 from PIL import Image
 
-folder = Path(__file__).resolve().parents[2] / "public/samples/sstd_bit"
+folder = Path(__file__).resolve().parents[2] / "public/samples/group_n025_sstd"
 t = np.arange(3 * RATE) / RATE
 x = 0.18 * np.sin(2*np.pi*(220*t+35*t*t)) + 0.06*np.sin(2*np.pi*660*t)
 x *= np.sin(np.pi*t/3)**2

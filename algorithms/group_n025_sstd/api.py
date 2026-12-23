@@ -94,7 +94,7 @@ async def process(request):
     async with busy:
         try:
             async with request.form(max_files=2, max_fields=2, max_part_size=8192) as data:
-                if data.get("method_id") != "sstd_bit":
+                if data.get("method_id") != "group_n025_sstd":
                     return error("方法 ID 不匹配")
                 params = json.loads(data["parameters"])
                 audio = await data["audio"].read()
